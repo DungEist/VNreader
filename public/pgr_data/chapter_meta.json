@@ -248,7 +248,7 @@
     "catId": 1,
     "chapId": 1035,
     "name": "35 Echoes Adrift",
-    "background": "image/uifubenmaintabchapter/instanceiconpic35",
+    "background": "image/uifubenmaintabchapter/instanceiconpic35.png",
     "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpic35.webp"
   },
   "1_1036": {
@@ -299,6 +299,20 @@
     "name": "42 Steering By Light",
     "background": "image/uifubenmaintabchapter/instanceiconpic42",
     "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpic42.webp"
+  },
+  "1_1043": {
+    "catId": 1,
+    "chapId": 1043,
+    "name": "43 Anchored in Faith",
+    "background": "image/uifubenmaintabchapter/instanceiconpic43",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpic43.webp"
+  },
+  "1_1044": {
+    "catId": 1,
+    "chapId": 1044,
+    "name": "44 A Comet's Afterglow",
+    "background": "image/uifubenmaintabchapter/instanceiconpic44",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpic44.webp"
   },
   "2_2001": {
     "catId": 2,
@@ -411,6 +425,251 @@
     "name": "17 Steering By Light",
     "background": "image/uifubenmaintabchapter/instanceiconpic42",
     "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpic42.webp"
+  },
+  "2_2018": {
+    "catId": 2,
+    "chapId": 2018,
+    "name": "18 Anchored in Faith",
+    "background": "image/uifubenmaintabchapter/instanceiconpic43",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpic43.webp"
+  },
+  "14_14001": {
+    "catId": 14,
+    "chapId": 14001,
+    "name": "ER00 Reveries with a Whale",
+    "background": "image/uifubenmaintabchapter/instanceiconpicss18",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicss18.webp"
+  },
+  "14_14002": {
+    "catId": 14,
+    "chapId": 14002,
+    "name": "ER01 The Ark Beyond",
+    "background": "image/uifubenmaintabchapter/instanceiconpicer01",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer01.webp"
+  },
+  "14_14003": {
+    "catId": 14,
+    "chapId": 14003,
+    "name": "ER02 Cinder Burns",
+    "background": "image/uifubenmaintabchapter/instanceiconpicer02",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer02.webp"
+  },
+  "14_14004": {
+    "catId": 14,
+    "chapId": 14004,
+    "name": "ER03 Left Unsaid",
+    "background": "image/uifubenmaintabchapter/instanceiconpicer03",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer03.webp"
+  },
+  "14_14005": {
+    "catId": 14,
+    "chapId": 14005,
+    "name": "ER04 The Floating Reverie",
+    "background": "image/uifubenmaintabchapter/instanceiconpicer04",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer04.webp"
+  },
+  "14_14006": {
+    "catId": 14,
+    "chapId": 14006,
+    "name": "ER05 Sands of Wrath",
+    "background": "image/uifubenmaintabchapter/instanceiconpicer05",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer05.webp"
+  },
+  "14_14007": {
+    "catId": 14,
+    "chapId": 14007,
+    "name": "ER06 When Day Breaks",
+    "background": "image/uifubenmaintabchapter/instanceiconpicer06",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer06.webp"
+  },
+  "14_14008": {
+    "catId": 14,
+    "chapId": 14008,
+    "name": "ER07 Soaring Beyond",
+    "background": "image/uifubenmaintabchapter/instanceiconpicer07",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer07.webp"
+  },
+  "14_14009": {
+    "catId": 14,
+    "chapId": 14009,
+    "name": "ER08 The Long Goodbye",
+    "background": "image/uifubenmaintabchapter/instanceiconpicer08",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer08.webp"
+  },
+  "14_14010": {
+    "catId": 14,
+    "chapId": 14010,
+    "name": "ER09 Crescent Sun",
+    "background": "image/uifubenmaintabchapter/instanceiconpicer09",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer09.webp"
+  },
+  "14_14011": {
+    "catId": 14,
+    "chapId": 14011,
+    "name": "ER10 Deceivers' Rapture",
+    "background": "image/uifubenmaintabchapter/instanceiconpicer10",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer10.webp"
+  },
+  "14_14012": {
+    "catId": 14,
+    "chapId": 14012,
+    "name": "ER11 Begin Anew",
+    "background": "image/uifubenmaintabchapter/instanceiconpicer11",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer11.webp"
+  },
+  "14_14013": {
+    "catId": 14,
+    "chapId": 14013,
+    "name": "ER12 Spark to Wildfire",
+    "background": "image/uifubenmaintabchapter/instanceiconpicer12",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer12.webp"
+  },
+  "14_14014": {
+    "catId": 14,
+    "chapId": 14014,
+    "name": "ER13 Woven Prologue",
+    "background": "image/uifubenmaintabchapter/instanceiconpicer13",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer13.webp"
+  },
+  "14_14015": {
+    "catId": 14,
+    "chapId": 14015,
+    "name": "ER14 Ideal Cage",
+    "background": "image/uifubenmaintabchapter/instanceiconpicer14",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer14.webp"
+  },
+  "14_14016": {
+    "catId": 14,
+    "chapId": 14016,
+    "name": "ER15 The Dying Sun",
+    "background": "image/uifubenmaintabchapter/instanceiconpicer15",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer15.webp"
+  },
+  "14_14017": {
+    "catId": 14,
+    "chapId": 14017,
+    "name": "ER16 Of Solitude and Stillness",
+    "background": "image/uifubenmaintabchapter/instanceiconpicer16",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer16.webp"
+  },
+  "15_15001": {
+    "catId": 15,
+    "chapId": 15001,
+    "name": "Path of Remembrance",
+    "background": "image/bgcg/cg3201_18",
+    "bgUrl": "/pgr_assets/product/texture/image/bgcg/cg3201_18.webp"
+  },
+  "15_15002": {
+    "catId": 15,
+    "chapId": 15002,
+    "name": "On the Brink of Abyss",
+    "background": "image/bgcg/cg3201_19",
+    "bgUrl": "/pgr_assets/product/texture/image/bgcg/cg3201_19.webp"
+  },
+  "15_15003": {
+    "catId": 15,
+    "chapId": 15003,
+    "name": "Come Play!",
+    "background": "image/bgcg/cg3401_21",
+    "bgUrl": "/pgr_assets/product/texture/image/bgcg/cg3401_21.webp"
+  },
+  "15_15004": {
+    "catId": 15,
+    "chapId": 15004,
+    "name": "Heart Compass",
+    "background": "image/bgcg/cg3601_12",
+    "bgUrl": "/pgr_assets/product/texture/image/bgcg/cg3601_12.webp"
+  },
+  "15_15005": {
+    "catId": 15,
+    "chapId": 15005,
+    "name": "Candle Light Torment",
+    "background": "image/bgcg/cg3901_38",
+    "bgUrl": "/pgr_assets/product/texture/image/bgcg/cg3901_38.webp"
+  },
+  "15_15006": {
+    "catId": 15,
+    "chapId": 15006,
+    "name": "Land of Bliss",
+    "background": "image/bgcg/cg5201_09",
+    "bgUrl": "/pgr_assets/product/texture/image/bgcg/cg5201_09.webp"
+  },
+  "8_6002": {
+    "catId": 8,
+    "chapId": 6002,
+    "name": "EX00 Frozen Darkness",
+    "background": "image/bgcg/cgjd05",
+    "bgUrl": "/pgr_assets/product/texture/image/bgcg/cgjd05.webp"
+  },
+  "8_8001": {
+    "catId": 8,
+    "chapId": 8001,
+    "name": "EX01 Grand Blue",
+    "background": "image/uifubenmaintabchapter/instanceiconpicex01",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicex01.webp"
+  },
+  "8_8002": {
+    "catId": 8,
+    "chapId": 8002,
+    "name": "EX02 Firn Night",
+    "background": "image/uifubenmaintabchapter/instanceiconpicex02",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicex02.webp"
+  },
+  "8_8003": {
+    "catId": 8,
+    "chapId": 8003,
+    "name": "EX03 Lost Chapter",
+    "background": "image/uifubenmaintabchapter/instanceiconpicex03",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicex03.webp"
+  },
+  "8_8004": {
+    "catId": 8,
+    "chapId": 8004,
+    "name": "EX04 Echo Aria",
+    "background": "image/uifubenmaintabchapter/instanceiconpicex04",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicex04.webp"
+  },
+  "8_8005": {
+    "catId": 8,
+    "chapId": 8005,
+    "name": "EX05 Inscription of Labyrinth",
+    "background": "image/uifubenmaintabchapter/instanceiconpicex05",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicex05.webp"
+  },
+  "9_9001": {
+    "catId": 9,
+    "chapId": 9001,
+    "name": "EX01 Grand Blue",
+    "background": "image/uifubenmaintabchapter/instanceiconpicex01",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicex01.webp"
+  },
+  "9_9002": {
+    "catId": 9,
+    "chapId": 9002,
+    "name": "EX02 Firn Night",
+    "background": "image/uifubenmaintabchapter/instanceiconpicex02",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicex02.webp"
+  },
+  "9_9003": {
+    "catId": 9,
+    "chapId": 9003,
+    "name": "EX03 Lost Chapter",
+    "background": "image/uifubenmaintabchapter/instanceiconpicex03",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicex03.webp"
+  },
+  "9_9004": {
+    "catId": 9,
+    "chapId": 9004,
+    "name": "EX04 Echo Aria",
+    "background": "image/uifubenmaintabchapter/instanceiconpicex04",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicex04.webp"
+  },
+  "9_9005": {
+    "catId": 9,
+    "chapId": 9005,
+    "name": "EX05 Inscription of Labyrinth",
+    "background": "image/uifubenmaintabchapter/instanceiconpicex05",
+    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicex05.webp"
   },
   "3_30100": {
     "catId": 3,
@@ -629,6 +888,13 @@
     "background": "image/bgcg/cgqz3003",
     "bgUrl": "/pgr_assets/product/texture/image/bgcg/cgqz3003.webp"
   },
+  "9000011_9000005": {
+    "catId": 9000011,
+    "chapId": 9000005,
+    "name": "Memory Rescue",
+    "background": "image/bgcg/cgqz1005",
+    "bgUrl": "/pgr_assets/product/texture/image/bgcg/cgqz1005.webp"
+  },
   "5_5001": {
     "catId": 5,
     "chapId": 5001,
@@ -656,6 +922,62 @@
     "name": "Golden No More",
     "background": "image/uiarchivestorybanner/uiexplorebg4",
     "bgUrl": "/pgr_assets/product/texture/image/uiarchivestorybanner/uiexplorebg4.webp"
+  },
+  "7_7001": {
+    "catId": 7,
+    "chapId": 7001,
+    "name": "Port Kyaranta",
+    "background": "image/bgstory/bgstory91",
+    "bgUrl": "/pgr_assets/product/texture/image/bgstory/bgstory91.webp"
+  },
+  "7_7002": {
+    "catId": 7,
+    "chapId": 7002,
+    "name": "Glazed Arch",
+    "background": "image/uiarchivestorybanner/uiassign2",
+    "bgUrl": "/pgr_assets/product/texture/image/uiarchivestorybanner/uiassign2.webp"
+  },
+  "7_7003": {
+    "catId": 7,
+    "chapId": 7003,
+    "name": "Yazaki Reclaimed Land",
+    "background": "image/bgstory/bgstory68",
+    "bgUrl": "/pgr_assets/product/texture/image/bgstory/bgstory68.webp"
+  },
+  "7_7004": {
+    "catId": 7,
+    "chapId": 7004,
+    "name": "Bayside Fort",
+    "background": "image/bgstory/bgstory81",
+    "bgUrl": "/pgr_assets/product/texture/image/bgstory/bgstory81.webp"
+  },
+  "7_7005": {
+    "catId": 7,
+    "chapId": 7005,
+    "name": "Southwood Road",
+    "background": "image/bgstory/bgstory176",
+    "bgUrl": "/pgr_assets/product/texture/image/bgstory/bgstory176.webp"
+  },
+  "7_7006": {
+    "catId": 7,
+    "chapId": 7006,
+    "name": "K-44 Defense Line",
+    "background": "image/bgstory/bgstory77",
+    "bgUrl": "/pgr_assets/product/texture/image/bgstory/bgstory77.webp"
+  },
+  "7_7007": {
+    "catId": 7,
+    "chapId": 7007,
+    "name": "Achilles",
+    "background": "image/bgstory/bgstory29",
+    "bgUrl": "/pgr_assets/product/texture/image/bgstory/bgstory29.webp"
+  },
+  "7_7008": {
+    "catId": 7,
+    "chapId": 7008,
+    "name": "Cape Nohama Air Base",
+    "background": "image/bgstory/bgstory84",
+    "bgUrl": "/pgr_assets/product/texture/image/bgstory/bgstory84.webp"
   },
   "6_6003": {
     "catId": 6,
@@ -691,6 +1013,13 @@
     "name": "Joint Warfare",
     "background": "image/uiarchivestorybanner/fubenactivitybanner12",
     "bgUrl": "/pgr_assets/product/texture/image/uiarchivestorybanner/fubenactivitybanner12.webp"
+  },
+  "6_6011": {
+    "catId": 6,
+    "chapId": 6011,
+    "name": "Leaf-Ferried Dreams",
+    "background": "image/bgstory/bgstory154",
+    "bgUrl": "/pgr_assets/product/texture/image/bgstory/bgstory154.webp"
   },
   "6_6019": {
     "catId": 6,
@@ -895,159 +1224,19 @@
     "background": "image/uipokerguessing2/uipokerguessing3bgcg1",
     "bgUrl": "/pgr_assets/product/texture/image/uipokerguessing2/uipokerguessing3bgcg1.webp"
   },
-  "7_7001": {
-    "catId": 7,
-    "chapId": 7001,
-    "name": "Port Kyaranta",
-    "background": "image/bgstory/bgstory91",
-    "bgUrl": "/pgr_assets/product/texture/image/bgstory/bgstory91.webp"
+  "6_6121": {
+    "catId": 6,
+    "chapId": 6121,
+    "name": "Love's Leisure Hour",
+    "background": "image/uienvelopeguessing/uienvelopeguessingspecialinvitationbg3",
+    "bgUrl": "/pgr_assets/product/texture/image/uienvelopeguessing/uienvelopeguessingspecialinvitationbg3.webp"
   },
-  "7_7002": {
-    "catId": 7,
-    "chapId": 7002,
-    "name": "Glazed Arch",
-    "background": "image/uiarchivestorybanner/uiassign2",
-    "bgUrl": "/pgr_assets/product/texture/image/uiarchivestorybanner/uiassign2.webp"
-  },
-  "7_7003": {
-    "catId": 7,
-    "chapId": 7003,
-    "name": "Yazaki Reclaimed Land",
-    "background": "image/bgstory/bgstory68",
-    "bgUrl": "/pgr_assets/product/texture/image/bgstory/bgstory68.webp"
-  },
-  "7_7004": {
-    "catId": 7,
-    "chapId": 7004,
-    "name": "Bayside Fort",
-    "background": "image/bgstory/bgstory81",
-    "bgUrl": "/pgr_assets/product/texture/image/bgstory/bgstory81.webp"
-  },
-  "7_7005": {
-    "catId": 7,
-    "chapId": 7005,
-    "name": "Southwood Road",
-    "background": "image/bgstory/bgstory176",
-    "bgUrl": "/pgr_assets/product/texture/image/bgstory/bgstory176.webp"
-  },
-  "7_7006": {
-    "catId": 7,
-    "chapId": 7006,
-    "name": "K-44 Defense Line",
-    "background": "image/bgstory/bgstory77",
-    "bgUrl": "/pgr_assets/product/texture/image/bgstory/bgstory77.webp"
-  },
-  "7_7007": {
-    "catId": 7,
-    "chapId": 7007,
-    "name": "Achilles",
-    "background": "image/bgstory/bgstory29",
-    "bgUrl": "/pgr_assets/product/texture/image/bgstory/bgstory29.webp"
-  },
-  "7_7008": {
-    "catId": 7,
-    "chapId": 7008,
-    "name": "Cape Nohama Air Base",
-    "background": "image/bgstory/bgstory84",
-    "bgUrl": "/pgr_assets/product/texture/image/bgstory/bgstory84.webp"
-  },
-  "8_6002": {
-    "catId": 8,
-    "chapId": 6002,
-    "name": "EX00 Frozen Darkness",
-    "background": "image/bgcg/cgjd05",
-    "bgUrl": "/pgr_assets/product/texture/image/bgcg/cgjd05.webp"
-  },
-  "8_8001": {
-    "catId": 8,
-    "chapId": 8001,
-    "name": "EX01 Grand Blue",
-    "background": "image/uifubenmaintabchapter/instanceiconpicex01",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicex01.webp"
-  },
-  "8_8002": {
-    "catId": 8,
-    "chapId": 8002,
-    "name": "EX02 Firn Night",
-    "background": "image/uifubenmaintabchapter/instanceiconpicex02",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicex02.webp"
-  },
-  "8_8003": {
-    "catId": 8,
-    "chapId": 8003,
-    "name": "EX03 Lost Chapter",
-    "background": "image/uifubenmaintabchapter/instanceiconpicex03",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicex03.webp"
-  },
-  "8_8004": {
-    "catId": 8,
-    "chapId": 8004,
-    "name": "EX04 Echo Aria",
-    "background": "image/uifubenmaintabchapter/instanceiconpicex04",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicex04.webp"
-  },
-  "8_8005": {
-    "catId": 8,
-    "chapId": 8005,
-    "name": "EX05 Inscription of Labyrinth",
-    "background": "image/uifubenmaintabchapter/instanceiconpicex05",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicex05.webp"
-  },
-  "9_9001": {
-    "catId": 9,
-    "chapId": 9001,
-    "name": "EX01 Grand Blue",
-    "background": "image/uifubenmaintabchapter/instanceiconpicex01",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicex01.webp"
-  },
-  "9_9002": {
-    "catId": 9,
-    "chapId": 9002,
-    "name": "EX02 Firn Night",
-    "background": "image/uifubenmaintabchapter/instanceiconpicex02",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicex02.webp"
-  },
-  "9_9003": {
-    "catId": 9,
-    "chapId": 9003,
-    "name": "EX03 Lost Chapter",
-    "background": "image/uifubenmaintabchapter/instanceiconpicex03",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicex03.webp"
-  },
-  "9_9004": {
-    "catId": 9,
-    "chapId": 9004,
-    "name": "EX04 Echo Aria",
-    "background": "image/uifubenmaintabchapter/instanceiconpicex04",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicex04.webp"
-  },
-  "9_9005": {
-    "catId": 9,
-    "chapId": 9005,
-    "name": "EX05 Inscription of Labyrinth",
-    "background": "image/uifubenmaintabchapter/instanceiconpicex05",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicex05.webp"
-  },
-  "10_10001": {
-    "catId": 10,
-    "chapId": 10001,
-    "name": "Untold Naraka",
-    "background": "image/bgstory/bgstory298",
-    "bgUrl": "/pgr_assets/product/texture/image/bgstory/bgstory298.webp"
-  },
-  "10_10002": {
-    "catId": 10,
-    "chapId": 10002,
-    "name": "Blazing Simulacrum",
-    "background": "image/bgcg/cg4001_08",
-    "bgUrl": "/pgr_assets/product/texture/image/bgcg/cg4001_08.webp"
-  },
-  "10_10003": {
-    "catId": 10,
-    "chapId": 10003,
-    "name": "Lamento di Phantasma",
-    "background": "image/bgcg/cg5601_10",
-    "bgUrl": "/pgr_assets/product/texture/image/bgcg/cg5601_10.webp"
+  "6_6122": {
+    "catId": 6,
+    "chapId": 6122,
+    "name": "Circuit Calculus",
+    "background": "image/bgstory/bgstory669",
+    "bgUrl": "/pgr_assets/product/texture/image/bgstory/bgstory669.webp"
   },
   "11_6001": {
     "catId": 11,
@@ -1069,6 +1258,13 @@
     "name": "Ring in the New Year",
     "background": "image/uifubenyuandan/uiyuandanbg01",
     "bgUrl": "/pgr_assets/product/texture/image/uifubenyuandan/uiyuandanbg01.webp"
+  },
+  "11_6023": {
+    "catId": 11,
+    "chapId": 6023,
+    "name": "Spring Gala",
+    "background": "image/bgstory/bgstory310",
+    "bgUrl": "/pgr_assets/product/texture/image/bgstory/bgstory310.webp"
   },
   "11_6024": {
     "catId": 11,
@@ -1280,6 +1476,13 @@
     "background": "image/bgcg/cghb105",
     "bgUrl": "/pgr_assets/product/texture/image/bgcg/cghb105.webp"
   },
+  "11_6051": {
+    "catId": 11,
+    "chapId": 6051,
+    "name": "Years of Us",
+    "background": "image/bgcg/cg6901_12",
+    "bgUrl": "/pgr_assets/product/texture/image/bgcg/cg6901_12.webp"
+  },
   "12_12001": {
     "catId": 12,
     "chapId": 12001,
@@ -1293,6 +1496,34 @@
     "name": "Frost Oath",
     "background": "image/uipartnerteaching/chapter/uipartnerteachingchapterbg02",
     "bgUrl": "/pgr_assets/product/texture/image/uipartnerteaching/chapter/uipartnerteachingchapterbg02.webp"
+  },
+  "10_10001": {
+    "catId": 10,
+    "chapId": 10001,
+    "name": "Untold Naraka",
+    "background": "image/bgstory/bgstory298",
+    "bgUrl": "/pgr_assets/product/texture/image/bgstory/bgstory298.webp"
+  },
+  "10_10002": {
+    "catId": 10,
+    "chapId": 10002,
+    "name": "Blazing Simulacrum",
+    "background": "image/bgcg/cg4001_08",
+    "bgUrl": "/pgr_assets/product/texture/image/bgcg/cg4001_08.webp"
+  },
+  "10_10003": {
+    "catId": 10,
+    "chapId": 10003,
+    "name": "Lamento di Phantasma",
+    "background": "image/bgcg/cg5601_10",
+    "bgUrl": "/pgr_assets/product/texture/image/bgcg/cg5601_10.webp"
+  },
+  "10_10004": {
+    "catId": 10,
+    "chapId": 10004,
+    "name": "Dream of Stagnant Cycle",
+    "background": "image/bgcg/cg6801_1",
+    "bgUrl": "/pgr_assets/product/texture/image/bgcg/cg6801_1.webp"
   },
   "13_13001": {
     "catId": 13,
@@ -1321,167 +1552,6 @@
     "name": "Awakening Tundra",
     "background": "image/uitheatre4/uitheatre4mainbg1",
     "bgUrl": "/pgr_assets/product/texture/image/uitheatre4/uitheatre4mainbg1.webp"
-  },
-  "14_14001": {
-    "catId": 14,
-    "chapId": 14001,
-    "name": "ER00 Reveries with a Whale",
-    "background": "image/uifubenmaintabchapter/instanceiconpicss18",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicss18.webp"
-  },
-  "14_14002": {
-    "catId": 14,
-    "chapId": 14002,
-    "name": "ER01 The Ark Beyond",
-    "background": "image/uifubenmaintabchapter/instanceiconpicer01",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer01.webp"
-  },
-  "14_14003": {
-    "catId": 14,
-    "chapId": 14003,
-    "name": "ER02 Cinder Burns",
-    "background": "image/uifubenmaintabchapter/instanceiconpicer02",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer02.webp"
-  },
-  "14_14004": {
-    "catId": 14,
-    "chapId": 14004,
-    "name": "ER03 Left Unsaid",
-    "background": "image/uifubenmaintabchapter/instanceiconpicer03",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer03.webp"
-  },
-  "14_14005": {
-    "catId": 14,
-    "chapId": 14005,
-    "name": "ER04 The Floating Reverie",
-    "background": "image/uifubenmaintabchapter/instanceiconpicer04",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer04.webp"
-  },
-  "14_14006": {
-    "catId": 14,
-    "chapId": 14006,
-    "name": "ER05 Sands of Wrath",
-    "background": "image/uifubenmaintabchapter/instanceiconpicer05",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer05.webp"
-  },
-  "14_14007": {
-    "catId": 14,
-    "chapId": 14007,
-    "name": "ER06 When Day Breaks",
-    "background": "image/uifubenmaintabchapter/instanceiconpicer06",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer06.webp"
-  },
-  "14_14008": {
-    "catId": 14,
-    "chapId": 14008,
-    "name": "ER07 Soaring Beyond",
-    "background": "image/uifubenmaintabchapter/instanceiconpicer07",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer07.webp"
-  },
-  "14_14009": {
-    "catId": 14,
-    "chapId": 14009,
-    "name": "ER08 The Long Goodbye",
-    "background": "image/uifubenmaintabchapter/instanceiconpicer08",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer08.webp"
-  },
-  "14_14010": {
-    "catId": 14,
-    "chapId": 14010,
-    "name": "ER09 Crescent Sun",
-    "background": "image/uifubenmaintabchapter/instanceiconpicer09",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer09.webp"
-  },
-  "14_14011": {
-    "catId": 14,
-    "chapId": 14011,
-    "name": "ER10 Deceivers' Rapture",
-    "background": "image/uifubenmaintabchapter/instanceiconpicer10",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer10.webp"
-  },
-  "14_14012": {
-    "catId": 14,
-    "chapId": 14012,
-    "name": "ER11 Begin Anew",
-    "background": "image/uifubenmaintabchapter/instanceiconpicer11",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer11.webp"
-  },
-  "14_14013": {
-    "catId": 14,
-    "chapId": 14013,
-    "name": "ER12 Spark to Wildfire",
-    "background": "image/uifubenmaintabchapter/instanceiconpicer12",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer12.webp"
-  },
-  "14_14014": {
-    "catId": 14,
-    "chapId": 14014,
-    "name": "ER13 Woven Prologue",
-    "background": "image/uifubenmaintabchapter/instanceiconpicer13",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer13.webp"
-  },
-  "14_14015": {
-    "catId": 14,
-    "chapId": 14015,
-    "name": "ER14 Ideal Cage",
-    "background": "image/uifubenmaintabchapter/instanceiconpicer14",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer14.webp"
-  },
-  "14_14016": {
-    "catId": 14,
-    "chapId": 14016,
-    "name": "ER15 The Dying Sun",
-    "background": "image/uifubenmaintabchapter/instanceiconpicer15",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer15.webp"
-  },
-  "14_14017": {
-    "catId": 14,
-    "chapId": 14017,
-    "name": "ER16 Of Solitude and Stillness",
-    "background": "image/uifubenmaintabchapter/instanceiconpicer16",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpicer16.webp"
-  },
-  "15_15001": {
-    "catId": 15,
-    "chapId": 15001,
-    "name": "Path of Remembrance",
-    "background": "image/bgcg/cg3201_18",
-    "bgUrl": "/pgr_assets/product/texture/image/bgcg/cg3201_18.webp"
-  },
-  "15_15002": {
-    "catId": 15,
-    "chapId": 15002,
-    "name": "On the Brink of Abyss",
-    "background": "image/bgcg/cg3201_19",
-    "bgUrl": "/pgr_assets/product/texture/image/bgcg/cg3201_19.webp"
-  },
-  "15_15003": {
-    "catId": 15,
-    "chapId": 15003,
-    "name": "Come Play!",
-    "background": "image/bgcg/cg3401_21",
-    "bgUrl": "/pgr_assets/product/texture/image/bgcg/cg3401_21.webp"
-  },
-  "15_15004": {
-    "catId": 15,
-    "chapId": 15004,
-    "name": "Heart Compass",
-    "background": "image/bgcg/cg3601_12",
-    "bgUrl": "/pgr_assets/product/texture/image/bgcg/cg3601_12.webp"
-  },
-  "15_15005": {
-    "catId": 15,
-    "chapId": 15005,
-    "name": "Candle Light Torment",
-    "background": "image/bgcg/cg3901_38",
-    "bgUrl": "/pgr_assets/product/texture/image/bgcg/cg3901_38.webp"
-  },
-  "15_15006": {
-    "catId": 15,
-    "chapId": 15006,
-    "name": "Land of Bliss",
-    "background": "image/bgcg/cg5201_09",
-    "bgUrl": "/pgr_assets/product/texture/image/bgcg/cg5201_09.webp"
   },
   "16_16001": {
     "catId": 16,
@@ -1531,6 +1601,13 @@
     "name": "Shrouded Requiem",
     "background": "image/uifubenmaintabchapter/instanceiconpictheatre6",
     "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpictheatre6.webp"
+  },
+  "9000010_9000004": {
+    "catId": 9000010,
+    "chapId": 9000004,
+    "name": "Weapon Collection",
+    "background": "image/bgstory/bgstory14",
+    "bgUrl": "/pgr_assets/product/texture/image/bgstory/bgstory14.webp"
   },
   "1000_1011002": {
     "catId": 1000,
@@ -2071,20 +2148,6 @@
     "background": "image/rolecharacter/roleheadr5kalienina1",
     "bgUrl": "/pgr_assets/product/texture/image/rolecharacter/roleheadr5kalienina1.webp"
   },
-  "1_1043": {
-    "catId": 1,
-    "chapId": 1043,
-    "name": "43 Anchored in Faith",
-    "background": "image/uifubenmaintabchapter/instanceiconpic43",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpic43.webp"
-  },
-  "2_2018": {
-    "catId": 2,
-    "chapId": 2018,
-    "name": "18 Anchored in Faith",
-    "background": "image/uifubenmaintabchapter/instanceiconpic43",
-    "bgUrl": "/pgr_assets/product/texture/image/uifubenmaintabchapter/instanceiconpic43.webp"
-  },
   "1000_1421003": {
     "catId": 1000,
     "chapId": 1421003,
@@ -2092,11 +2155,11 @@
     "background": "image/rolecharacter/roleheadr3adelaide1",
     "bgUrl": "/pgr_assets/product/texture/image/rolecharacter/roleheadr3adelaide1.webp"
   },
-  "10_9000006": {
-    "catId": 10,
-    "chapId": 9000006,
-    "name": "Dream of Stagnant Cycle",
-    "background": "image/bgcg/cg6801_1",
-    "bgUrl": "/pgr_assets/product/texture/image/bgcg/cg6801_1.webp"
+  "1000_1431003": {
+    "catId": 1000,
+    "chapId": 1431003,
+    "name": "Leia: Fortunaster",
+    "background": "image/rolecharacter/roleheadr3laiya1",
+    "bgUrl": "/pgr_assets/product/texture/image/rolecharacter/roleheadr3laiya1.webp"
   }
 }
